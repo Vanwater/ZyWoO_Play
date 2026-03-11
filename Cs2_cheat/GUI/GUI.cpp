@@ -149,7 +149,7 @@ void Draw_Menu() {
     if (g_ShowMenu) {
         static int selected_tab = 0;
 
-        ImGui::Begin("大国重器，科技强国——Vanwater V1.0.3", nullptr, ImGuiWindowFlags_NoCollapse);
+        ImGui::Begin("大国重器，科技强国——Vanwater 3.10", nullptr, ImGuiWindowFlags_NoCollapse);
 
         if (ImGui::BeginTabBar("Tabs")) {
             if (ImGui::BeginTabItem("简介")) {
@@ -166,11 +166,11 @@ void Draw_Menu() {
             }
             
             if (ImGui::BeginTabItem("自瞄")) {
-                selected_tab = 3;
+                selected_tab = 4;
                 ImGui::EndTabItem();
             }
             if (ImGui::BeginTabItem("杂项")) {
-                selected_tab = 4;
+                selected_tab = 3;
                 ImGui::EndTabItem();
             }
             if (ImGui::BeginTabItem("碎碎念")) {
@@ -259,7 +259,7 @@ void Draw_Menu() {
             ImGui::Text("杂鱼杂鱼杂鱼杂鱼 XD");
             ImGui::Text("更别找我麻烦哦");
             if (ImGui::Button("我已知晓")) {
-                ImGui::Text("乖孩子!!!!");
+
             }
         }
         ImGui::End();

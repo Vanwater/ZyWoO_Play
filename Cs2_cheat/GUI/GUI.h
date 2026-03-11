@@ -75,5 +75,4 @@ namespace Cheat {
 		inline std::unordered_map<uint16_t, std::tuple<float, float, float>> weapon_rcs;
 	}
 }
-
 void Draw_Menu();

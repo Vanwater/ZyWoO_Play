@@ -52,8 +52,8 @@ void RunRCS(uintptr_t localpawn, uintptr_t client, Vector3& finalAngles) {
         new_viewAngles.x = current_angles.x + (new_viewAngles.x - current_angles.x) * smooth_factor;
         new_viewAngles.y = current_angles.y + (new_viewAngles.y - current_angles.y) * smooth_factor;
 
-        //NormalizePitch(new_viewAngles.x);
-        //NormalizeYaw(new_viewAngles.y);
+        NormalizePitch(new_viewAngles.x);
+        NormalizeYaw(new_viewAngles.y);
         new_viewAngles.z = 0.0f;
 
         finalAngles = new_viewAngles;
